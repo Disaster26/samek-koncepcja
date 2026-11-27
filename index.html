@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Montaż maszyn i automatyka przemysłowa, Bytom | Samek Automation</title>
+<meta name="description" content="Montaż i ustawianie maszyn przemysłowych, szafy sterownicze, okablowanie, uruchomienia i testy. Samek Automation, Samuel Rzeźnik, Bytom.">
+<meta name="theme-color" content="#0F1419">
+<link rel="icon" href="img/znak.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sg-lat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-400-lat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-m-760.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-760.webp 760w, img/hero-m-1000.webp 1000w, img/hero-m-1240.webp 1240w" imagesizes="100vw" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-1920.webp" imagesrcset="img/hero-960.webp 960w, img/hero-1280.webp 1280w, img/hero-1600.webp 1600w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" imagesizes="100vw" media="(min-width:761px)" fetchpriority="high">
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:300 700;font-display:swap;src:url(fonts/sg-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Space Grotesk";font-weight:300 700;font-display:swap;src:url(fonts/sg-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(fonts/plex-400-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(fonts/plex-400-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(fonts/plex-600-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(fonts/plex-600-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"IBM Plex Mono";font-weight:500;font-display:swap;src:url(fonts/mono-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Mono";font-weight:500;font-display:swap;src:url(fonts/mono-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{
+  --grafit:#0F1419;   /* ciemna sekcja, tekst */
+  --stal:#1B2430;
+  --run:#19C25B;      /* dioda RUN sterownika - akcent marki */
+  --run-c:#0B8A3E;    /* zieleń do tekstu na bieli */
+  --szary:#EEF2F5;
+  --linia:#D3DAE2;
+  --tekst:#0F1419;
+  --tekst2:#4A5563;
+  --wrap:min(1400px,100% - 2*clamp(16px,4.5vw,64px));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--tekst);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;line-height:1.06;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,4.2vw,54px)}
+h2+p{margin-top:20px}
+h3{font-size:22px;line-height:1.2;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.wrap{width:var(--wrap);margin-inline:auto}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;letter-spacing:.02em}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:2px solid var(--run);outline-offset:3px}
+
+/* szczebel drabinki - motyw z nazwy i schematu sterownika (styk -| |- i cewka -( )-) */
+.szczebel{display:flex;align-items:center;width:100%;height:22px;color:currentColor}
+.szczebel i{flex:1;height:2px;background:currentColor;opacity:.55}
+.szczebel svg{flex:none;width:30px;height:22px;overflow:visible}
+.szczebel .dioda{flex:none;width:10px;height:10px;border-radius:50%;background:var(--run);box-shadow:0 0 0 3px rgba(25,194,91,.22),0 0 14px rgba(25,194,91,.8);margin-left:10px}
+
+/* przyciski */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 24px;border-radius:4px;font:600 16px/1 "IBM Plex Sans",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-run{background:var(--run);color:#06140B}
+.btn-run:hover{background:#2BDA6E}
+.btn-run::before{content:"";width:8px;height:8px;border-radius:50%;background:#06140B;opacity:.8}
+.btn-jasny{gap:0;border-color:rgba(255,255,255,.7);color:#fff}
+.btn-jasny:hover{background:#fff;color:var(--grafit)}
+.btn-ciemny{border-color:var(--grafit);color:var(--grafit)}
+.btn-ciemny:hover{background:var(--grafit);color:#fff}
+
+/* nagłówek */
+.top{position:fixed;inset:0 0 auto;z-index:20;color:#fff;transition:background .25s,color .25s,box-shadow .25s}
+.top.jasny{background:#fff;color:var(--grafit);box-shadow:0 1px 0 var(--linia)}
+.top-in{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+.marka{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.marka svg{width:36px;height:36px;flex:none}
+.marka span{font:700 19px/1 "Space Grotesk",sans-serif;letter-spacing:.06em}
+.marka small{display:block;font:500 11px/1 "IBM Plex Mono",monospace;letter-spacing:.16em;margin-top:4px;opacity:.75}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{text-decoration:none;font-weight:600;font-size:15px}
+.nav a:not(.btn):hover{color:var(--run)}
+.top.jasny .nav a:not(.btn):hover{color:var(--run-c)}
+.nav .btn{min-height:44px;padding:0 18px}
+.burger{display:none;background:none;border:0;color:inherit;width:48px;height:48px;margin-right:-10px;cursor:pointer}
+.burger svg{width:26px;height:26px}
+.panel{position:fixed;inset:0;z-index:30;background:var(--grafit);color:#fff;padding:20px clamp(16px,5vw,32px) 32px;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .3s cubic-bezier(.3,.7,.3,1);visibility:hidden}
+.panel.otwarte{transform:none;visibility:visible}
+.panel-gora{display:flex;justify-content:space-between;align-items:center;height:52px}
+.panel-zamknij{background:none;border:0;color:#fff;width:48px;height:48px;margin-right:-10px;cursor:pointer}
+.panel nav{display:flex;flex-direction:column;margin-top:28px}
+.panel nav a{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);text-decoration:none;font:600 24px/1.2 "Space Grotesk",sans-serif}
+.panel nav a span{font:500 12px/1 "IBM Plex Mono",monospace;color:var(--run);letter-spacing:.1em}
+.panel .btn{margin-top:auto}
+
+/* pierwszy ekran */
+.hero{padding:0;position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--grafit);isolation:isolate}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture{z-index:-2}
+.hero picture img{object-fit:cover;object-position:62% 40%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,14,19,.92) 0%,rgba(10,14,19,.78) 32%,rgba(10,14,19,.25) 62%,rgba(10,14,19,0) 80%),linear-gradient(0deg,rgba(10,14,19,.55),rgba(10,14,19,0) 40%),linear-gradient(180deg,rgba(10,14,19,.7),rgba(10,14,19,0) 160px)}
+.hero-tresc{padding:110px 0 clamp(40px,7vh,88px)}
+.hero-box{max-width:min(780px,62vw)}
+.hero h1{font-size:clamp(30px,3.5vw,60px)}
+.hero h1 em{font-style:normal;color:var(--run);display:block;margin-top:.12em}
+.hero .szczebel{max-width:420px;margin:26px 0 22px;color:#fff}
+.hero p{font-size:clamp(16px,1.35vw,19px);color:rgba(255,255,255,.88);max-width:560px;margin:0}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-dane{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;color:rgba(255,255,255,.75)}
+.hero-dane b{color:#fff;font-weight:600}
+
+/* sekcje */
+section{padding:clamp(72px,9vw,128px) 0}
+.naglowek{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:clamp(36px,4.5vw,60px)}
+.naglowek p{color:var(--tekst2);font-size:18px;margin:0;max-width:560px}
+
+/* zakres - karty ze zdjęciami */
+.tor{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.karta{background:#fff;border:1px solid var(--linia);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.karta figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:var(--szary)}
+.karta figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.karta:hover figure img{transform:scale(1.03)}
+.karta-tresc{padding:22px 22px 26px;display:flex;flex-direction:column;flex:1}
+.karta .nr{display:flex;align-items:center;gap:10px;color:var(--run-c);font-size:13px;margin-bottom:12px}
+.karta .nr::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--linia),var(--linia)) left/100% 2px no-repeat}
+.karta h3{margin-bottom:10px}
+.karta p{color:var(--tekst2);font-size:16px;margin:0 0 14px}
+.karta ul{margin:auto 0 0;padding:0;list-style:none;font-size:15px}
+.karta li{padding:7px 0 7px 22px;border-top:1px solid var(--szary);position:relative}
+.karta li::before{content:"";position:absolute;left:2px;top:50%;width:10px;height:2px;background:var(--run-c)}
+.tor-nav{display:none}
+.zdj-uwaga{margin-top:18px;font-size:13px;color:var(--tekst2)}
+
+/* proces - drabinka */
+.proces{background:var(--szary)}
+.proces-siatka{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px clamp(40px,6vw,96px);align-items:start}
+.proces-opis{position:sticky;top:110px}
+.proces-opis p{color:var(--tekst2);font-size:18px;max-width:480px}
+.drabinka{position:relative;margin:0;padding:0 34px;list-style:none;counter-reset:k}
+.drabinka::before,.drabinka::after{content:"";position:absolute;top:0;bottom:0;width:3px;background:var(--grafit)}
+.drabinka::before{left:0}.drabinka::after{right:0}
+.rung{position:relative;padding:26px 0 30px;counter-increment:k}
+.rung-linia{display:flex;align-items:center;margin:0 -34px 18px;height:24px;color:var(--grafit)}
+.rung-linia i{flex:1;height:2px;background:currentColor}
+.rung-linia .styk{flex:none;width:34px;height:24px;margin:0 6px}
+.rung-linia .styk line.ruch{transition:transform .5s cubic-bezier(.3,.7,.3,1),stroke .4s;transform-origin:22px 12px}
+.rung.zal .styk line.ruch{stroke:var(--run-c)}
+.rung.zal .rung-linia i.za{background:var(--run-c)}
+.rung-linia{position:relative}
+.rung .adres{position:absolute;right:46px;top:-16px;font-size:12px;color:var(--tekst2)}
+.rung h3{display:flex;gap:12px;align-items:baseline}
+.rung h3::before{content:counter(k,decimal-leading-zero);font:500 14px/1 "IBM Plex Mono",monospace;color:var(--run-c)}
+.rung p{color:var(--tekst2);margin:10px 0 0;font-size:16px;max-width:600px}
+.rung-run .rung-linia .cewka{flex:none;width:38px;height:24px;margin:0 6px}
+.rung-run.zal .cewka circle{fill:var(--run);stroke:var(--run-c)}
+
+/* RUN - ciemna sekcja */
+.status{background:var(--grafit);color:#fff;padding:0;overflow:hidden}
+.status-siatka{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.status figure{margin:0;position:relative;min-height:420px}
+.status figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 50%}
+.status figcaption{position:absolute;left:16px;bottom:14px;font-size:12px;color:rgba(255,255,255,.75);background:rgba(10,14,19,.6);padding:4px 8px;border-radius:3px}
+.status-tresc{padding:clamp(56px,7vw,112px) clamp(20px,5vw,88px)}
+.status h2{max-width:560px}
+.status h2 span{color:var(--run)}
+.status p{color:rgba(255,255,255,.82);max-width:540px;font-size:18px}
+.lampki{display:flex;gap:26px;margin:30px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.14);flex-wrap:wrap}
+.lampka{display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,.65)}
+.lampka i{width:10px;height:10px;border-radius:50%;background:#334050}
+.lampka.on{color:#fff}
+.lampka.on i{background:var(--run);box-shadow:0 0 12px rgba(25,194,91,.9)}
+
+/* dla kogo */
+.dla{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--grafit)}
+.dla div{padding:28px 28px 8px 0;border-right:1px solid var(--linia);margin-right:28px}
+.dla div:last-child{border-right:0;margin-right:0}
+.dla .mono{color:var(--run-c);font-size:13px;display:block;margin-bottom:14px}
+.dla h3{margin-bottom:10px}
+.dla p{color:var(--tekst2);font-size:16px}
+
+/* kontakt */
+.kontakt{background:var(--szary)}
+.kontakt-siatka{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px clamp(40px,6vw,96px)}
+.kontakt-dane p{color:var(--tekst2);font-size:18px}
+.linie{margin:28px 0 0;padding:0;list-style:none}
+.linie li{border-top:1px solid var(--linia)}
+.linie li:last-child{border-bottom:1px solid var(--linia)}
+.linie a,.linie span{display:flex;align-items:center;gap:14px;padding:16px 0;text-decoration:none;font-weight:600;font-size:18px;word-break:break-word}
+.linie svg{width:22px;height:22px;flex:none;color:var(--run-c)}
+.linie a:hover{color:var(--run-c)}
+.formularz{background:#fff;border:1px solid var(--linia);border-radius:6px;padding:clamp(22px,3.5vw,40px)}
+.formularz .szczebel{color:var(--grafit);margin-bottom:22px}
+.pola{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pole{display:flex;flex-direction:column;gap:6px}
+.pole.cale{grid-column:1/-1}
+.pole label{font-size:14px;font-weight:600}
+.pole input,.pole textarea,.pole select{font:inherit;font-size:16px;padding:13px 14px;border:1px solid #B9C3CE;border-radius:4px;background:#fff;color:var(--tekst);width:100%}
+.pole textarea{min-height:130px;resize:vertical}
+.pole input:focus,.pole textarea:focus,.pole select:focus{outline:2px solid var(--run);outline-offset:0;border-color:var(--run-c)}
+.zgoda{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--tekst2);margin:18px 0 22px}
+.zgoda input{margin-top:4px;width:18px;height:18px;accent-color:var(--run-c);flex:none}
+.formularz .btn{width:100%}
+.komunikat{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);background:var(--grafit);color:#fff;padding:14px 20px;border-radius:4px;font-size:15px;z-index:40;transition:transform .3s;max-width:calc(100% - 32px);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.komunikat.widac{transform:translate(-50%,0)}
+
+/* stopka */
+.stopka{background:var(--grafit);color:#B7C0CA;padding:64px 0 28px;font-size:15px}
+.stopka .szczebel{color:#5E6B78;margin-bottom:40px}
+.stopka-siatka{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.stopka .marka{color:#fff;margin-bottom:14px}
+.stopka h4{margin:0 0 12px;color:#fff;font:600 15px/1.2 "IBM Plex Sans",sans-serif}
+.stopka ul{margin:0;padding:0;list-style:none}
+.stopka li{margin-bottom:8px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff}
+.stopka-dol{margin-top:44px;padding-top:22px;border-top:1px solid #26313D;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 24px;font-size:14px}
+.zrodla{margin-top:18px;font-size:12px;color:#7D8995;line-height:1.5}
+
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1180px){
+  .tor{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:980px){
+  .nav{display:none}
+  .burger{display:inline-flex;align-items:center;justify-content:center}
+  .naglowek,.proces-siatka,.status-siatka,.kontakt-siatka{grid-template-columns:1fr}
+  .proces-opis{position:static}
+  .status figure{min-height:340px;order:2}
+  .dla{grid-template-columns:1fr}
+  .dla div{border-right:0;margin-right:0;border-bottom:1px solid var(--linia);padding:24px 0 10px}
+  .dla div:last-child{border-bottom:0}
+  .stopka-siatka{grid-template-columns:1fr 1fr}
+  .stopka-siatka>div:first-child{grid-column:1/-1}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .top-in{height:64px}
+  html{scroll-padding-top:64px}
+  .hero picture img{object-position:50% 20%}
+  .hero::before{background:linear-gradient(0deg,rgba(10,14,19,.96) 0%,rgba(10,14,19,.86) 42%,rgba(10,14,19,.2) 70%,rgba(10,14,19,.35) 100%)}
+  .hero-tresc{padding:80px 0 24px}
+  .hero-box{max-width:none}
+  .hero p{font-size:15px;line-height:1.55}
+  .hero h1 em{margin-top:.08em}
+  .dl{display:none}
+  .hero .szczebel{margin:18px 0 14px}
+  .hero-cta{margin-top:22px;display:grid;grid-template-columns:1.25fr 1fr;gap:10px}
+  .hero-cta .btn{width:100%;padding:0 12px;min-height:50px}
+  .hero-dane{display:none}
+  .tor{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1*clamp(16px,4.5vw,64px));padding:0 clamp(16px,4.5vw,64px) 6px;scrollbar-width:none}
+  .tor::-webkit-scrollbar{display:none}
+  .karta{flex:0 0 84%;scroll-snap-align:start}
+  .tor-nav{display:flex;gap:8px;margin-top:16px;justify-content:flex-end}
+  .tor-nav button{width:46px;height:46px;border:1px solid var(--linia);background:#fff;border-radius:4px;cursor:pointer;color:var(--grafit)}
+  .tor-nav svg{width:20px;height:20px}
+  .pola{grid-template-columns:1fr}
+  .drabinka{padding:0 18px}
+  .rung-linia{margin:0 -18px 16px}
+  .rung .adres{display:none}
+}
+@media (max-width:420px){
+  .stopka-siatka{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:clamp(28px,7.9vw,33px)}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="znak" viewBox="0 0 40 40">
+    <rect x="3" y="3" width="3" height="34" fill="currentColor"/>
+    <rect x="34" y="3" width="3" height="34" fill="currentColor"/>
+    <path d="M6 20h7M13 13v14M18 13v14M18 20h4" stroke="currentColor" stroke-width="2.4" fill="none"/>
+    <circle cx="27" cy="20" r="4.6" fill="#19C25B"/>
+    <path d="M31.6 20H34" stroke="currentColor" stroke-width="2.4"/>
+  </symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="marka" href="#" aria-label="Samek Automation, strona główna"><svg aria-hidden="true"><use href="#znak"/></svg><span>SAMEK<small>AUTOMATION</small></span></a>
+    <nav class="nav" aria-label="Menu główne">
+      <a href="#zakres">Zakres prac</a>
+      <a href="#proces">Jak pracuję</a>
+      <a href="#dla-kogo">Dla kogo</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-run" href="tel:+48500314118">500 314 118</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h12"/></svg></button>
+  </div>
+</header>
+
+<div class="panel" id="panel" aria-hidden="true">
+  <div class="panel-gora">
+    <span class="marka"><svg aria-hidden="true"><use href="#znak"/></svg><span>SAMEK<small>AUTOMATION</small></span></span>
+    <button class="panel-zamknij" type="button" aria-label="Zamknij menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <nav aria-label="Menu mobilne">
+    <a href="#zakres">Zakres prac <span>01</span></a>
+    <a href="#proces">Jak pracuję <span>02</span></a>
+    <a href="#dla-kogo">Dla kogo <span>03</span></a>
+    <a href="#kontakt">Kontakt <span>04</span></a>
+  </nav>
+  <a class="btn btn-run" href="tel:+48500314118">Zadzwoń: 500 314 118</a>
+</div>
+
+<main id="tresc">
+<section class="hero" aria-label="Samek Automation">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/hero-m-480.webp 480w, img/hero-m-760.webp 760w, img/hero-m-1000.webp 1000w, img/hero-m-1240.webp 1240w" sizes="100vw" width="1240" height="1802">
+    <img src="img/hero-1920.webp" srcset="img/hero-960.webp 960w, img/hero-1280.webp 1280w, img/hero-1600.webp 1600w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" sizes="100vw" width="2560" height="1647" alt="Technik sprawdza ustawienia robota przemysłowego na hali produkcyjnej" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-tresc">
+    <div class="hero-box">
+      <h1>Montaż maszyn i automatyka przemysłowa w Bytomiu <em>Żeby linia pracowała sama.</em></h1>
+      <div class="szczebel" aria-hidden="true"><i></i><svg viewBox="0 0 30 22"><path d="M0 11h10M10 3v16M20 3v16M20 11h10" stroke="currentColor" stroke-width="2" fill="none"/></svg><i></i><span class="dioda"></span></div>
+      <p>Ustawiam i podłączam maszyny, buduję i okablowuję szafy sterownicze, uruchamiam i testuję. Do chwili, gdy na sterowniku zapala się zielone RUN, a maszyna robi swoje bez nadzoru.</p>
+      <div class="hero-cta">
+        <a class="btn btn-run" href="#kontakt">Zapytaj o termin</a>
+        <a class="btn btn-jasny" href="tel:+48500314118">Zadzwoń<span class="dl">: 500 314 118</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="zakres">
+  <div class="wrap">
+    <div class="naglowek">
+      <h2>Od fundamentu maszyny po pierwszy cykl</h2>
+      <p>Jedna osoba odpowiada za całą ścieżkę: mechanikę, przewody i sterowanie. Nie ma przerzucania winy między montażystą a elektrykiem.</p>
+    </div>
+    <div class="tor" id="tor-zakres">
+      <article class="karta">
+        <figure><img src="img/palety-640.webp" srcset="img/palety-640.webp 640w, img/palety-1000.webp 1000w, img/palety-1400.webp 1400w" sizes="(max-width:760px) 84vw, (max-width:1180px) 46vw, 340px" width="640" height="480" loading="lazy" alt="Roboty paletyzujące na linii produkcyjnej"></figure>
+        <div class="karta-tresc">
+          <span class="nr mono">I0.0</span>
+          <h3>Montaż i ustawienie maszyn</h3>
+          <p>Posadowienie, poziomowanie i połączenie maszyny z resztą linii.</p>
+          <ul><li>ustawienie i kotwienie</li><li>przenoszenie maszyn</li><li>podłączenie mediów</li></ul>
+        </div>
+      </article>
+      <article class="karta">
+        <figure><img src="img/plc-640.webp" srcset="img/plc-640.webp 640w, img/plc-1000.webp 1000w, img/plc-1400.webp 1400w" sizes="(max-width:760px) 84vw, (max-width:1180px) 46vw, 340px" width="640" height="360" loading="lazy" alt="Sterownik PLC z opisanymi przewodami w szafie sterowniczej"></figure>
+        <div class="karta-tresc">
+          <span class="nr mono">I0.1</span>
+          <h3>Szafy sterownicze i okablowanie</h3>
+          <p>Montaż aparatury, opisane przewody i porządek, w którym łatwo znaleźć usterkę.</p>
+          <ul><li>montaż szaf i korytek</li><li>okablowanie czujników</li><li>sterowniki PLC</li></ul>
+        </div>
+      </article>
+      <article class="karta">
+        <figure><img src="img/cela-640.webp" srcset="img/cela-640.webp 640w, img/cela-1000.webp 1000w, img/cela-1400.webp 1400w" sizes="(max-width:760px) 84vw, (max-width:1180px) 46vw, 340px" width="640" height="417" loading="lazy" alt="Stanowisko zrobotyzowane z wygrodzeniem i bramą bezpieczeństwa"></figure>
+        <div class="karta-tresc">
+          <span class="nr mono">I0.2</span>
+          <h3>Stanowiska i wygrodzenia</h3>
+          <p>Montaż stanowisk z robotem, osłon i elementów bezpieczeństwa.</p>
+          <ul><li>wygrodzenia i bramy</li><li>kurtyny i wyłączniki</li><li>przezbrojenia</li></ul>
+        </div>
+      </article>
+      <article class="karta">
+        <figure><img src="img/hmi-640.webp" srcset="img/hmi-640.webp 640w, img/hmi-1000.webp 1000w, img/hmi-1400.webp 1400w" sizes="(max-width:760px) 84vw, (max-width:1180px) 46vw, 340px" width="640" height="447" loading="lazy" alt="Panel operatorski maszyny z wykresem procesu"></figure>
+        <div class="karta-tresc">
+          <span class="nr mono">I0.3</span>
+          <h3>Uruchomienie i testy</h3>
+          <p>Sprawdzenie wejść i wyjść, pierwszy cykl, przekazanie operatorom.</p>
+          <ul><li>testy sygnałów</li><li>uruchomienie linii</li><li>serwis i modernizacje</li></ul>
+        </div>
+      </article>
+    </div>
+    <div class="tor-nav"><button type="button" data-tor="tor-zakres" data-kier="-1" aria-label="Poprzednia karta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-tor="tor-zakres" data-kier="1" aria-label="Następna karta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    <p class="zdj-uwaga">Zdjęcia poglądowe, do zamiany na zdjęcia z realizacji.</p>
+  </div>
+</section>
+
+<section class="proces" id="proces">
+  <div class="wrap proces-siatka">
+    <div class="proces-opis">
+      <h2>Każdy etap to szczebel, który musi się zamknąć</h2>
+      <p>Jak w schemacie sterownika: obwód działa dopiero wtedy, gdy wszystkie styki po drodze są zwarte. Dlatego żaden etap nie jest odhaczany na słowo, tylko sprawdzany.</p>
+      <a class="btn btn-ciemny" href="#kontakt">Opisz swoją maszynę</a>
+    </div>
+    <ol class="drabinka">
+      <li class="rung">
+        <div class="rung-linia" aria-hidden="true"><i class="za"></i><svg class="styk" viewBox="0 0 34 24"><path d="M0 12h10M10 4v16" stroke="currentColor" stroke-width="2" fill="none"/><line class="ruch" x1="24" y1="4" x2="24" y2="20" stroke="currentColor" stroke-width="2"/><path d="M24 12h10" stroke="currentColor" stroke-width="2"/></svg><i></i><span class="adres mono">I1.0</span></div>
+        <h3>Oględziny i dokumentacja</h3>
+        <p>Na miejscu sprawdzam podłoże, zasilanie, dostęp i dokumentację maszyny. Ustalamy zakres i termin.</p>
+      </li>
+      <li class="rung">
+        <div class="rung-linia" aria-hidden="true"><i class="za"></i><svg class="styk" viewBox="0 0 34 24"><path d="M0 12h10M10 4v16" stroke="currentColor" stroke-width="2" fill="none"/><line class="ruch" x1="24" y1="4" x2="24" y2="20" stroke="currentColor" stroke-width="2"/><path d="M24 12h10" stroke="currentColor" stroke-width="2"/></svg><i></i><span class="adres mono">I1.1</span></div>
+        <h3>Montaż mechaniczny</h3>
+        <p>Ustawienie, poziomowanie i kotwienie maszyny, połączenie z przenośnikami i resztą linii.</p>
+      </li>
+      <li class="rung">
+        <div class="rung-linia" aria-hidden="true"><i class="za"></i><svg class="styk" viewBox="0 0 34 24"><path d="M0 12h10M10 4v16" stroke="currentColor" stroke-width="2" fill="none"/><line class="ruch" x1="24" y1="4" x2="24" y2="20" stroke="currentColor" stroke-width="2"/><path d="M24 12h10" stroke="currentColor" stroke-width="2"/></svg><i></i><span class="adres mono">I1.2</span></div>
+        <h3>Szafa i przewody</h3>
+        <p>Montaż szafy sterowniczej, prowadzenie i opisanie przewodów, podłączenie czujników i napędów.</p>
+      </li>
+      <li class="rung">
+        <div class="rung-linia" aria-hidden="true"><i class="za"></i><svg class="styk" viewBox="0 0 34 24"><path d="M0 12h10M10 4v16" stroke="currentColor" stroke-width="2" fill="none"/><line class="ruch" x1="24" y1="4" x2="24" y2="20" stroke="currentColor" stroke-width="2"/><path d="M24 12h10" stroke="currentColor" stroke-width="2"/></svg><i></i><span class="adres mono">I1.3</span></div>
+        <h3>Testy sygnałów</h3>
+        <p>Każde wejście i wyjście sprawdzone z osobna, zanim maszyna wykona pierwszy ruch.</p>
+      </li>
+      <li class="rung rung-run">
+        <div class="rung-linia" aria-hidden="true"><i class="za"></i><svg class="cewka" viewBox="0 0 38 24"><path d="M0 12h9M29 12h9" stroke="currentColor" stroke-width="2"/><circle cx="19" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/></svg><i></i><span class="adres mono">Q0.0 RUN</span></div>
+        <h3>Uruchomienie i odbiór</h3>
+        <p>Pierwszy cykl, próby z produktem i przekazanie maszyny operatorom razem z opisem tego, co zostało zrobione.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="status" aria-labelledby="status-h">
+  <div class="status-siatka">
+    <figure>
+      <img src="img/plc-1000.webp" srcset="img/plc-640.webp 640w, img/plc-1000.webp 1000w, img/plc-1400.webp 1400w" sizes="(max-width:980px) 100vw, 50vw" width="1000" height="562" loading="lazy" alt="Zielona dioda RUN na sterowniku PLC">
+      <figcaption>Zdjęcie poglądowe</figcaption>
+    </figure>
+    <div class="status-tresc">
+      <h2 id="status-h">Robota jest skończona, gdy świeci <span>RUN</span>, a nie ERR</h2>
+      <p>Samek Automation to firma Samuela Rzeźnika z Bytomia. W automatyce chodzi o jedno: maszyna ma pracować sama, a ludzie mają mieć czas na swoją robotę zamiast pilnowania usterek.</p>
+      <p>Dlatego liczy się nie tylko montaż, ale i to, co zostaje po nim: porządek w szafie, opisane przewody i maszyna, którą da się później spokojnie serwisować.</p>
+      <div class="lampki" aria-hidden="true"><span class="lampka on"><i></i><span class="mono">RUN</span></span><span class="lampka"><i></i><span class="mono">PROG</span></span><span class="lampka"><i></i><span class="mono">ERR</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="dla-kogo">
+  <div class="wrap">
+    <div class="naglowek">
+      <h2>Dla kogo pracuję</h2>
+      <p>Pojedyncza maszyna albo cała linia. Na zlecenie zakładu albo jako podwykonawca firmy, która dostarcza urządzenia.</p>
+    </div>
+    <div class="dla">
+      <div><span class="mono">01</span><h3>Zakłady produkcyjne</h3><p>Nowa maszyna, przestawienie linii albo modernizacja sterowania bez długiego postoju produkcji.</p></div>
+      <div><span class="mono">02</span><h3>Producenci maszyn</h3><p>Montaż i uruchomienie u Państwa klienta, gdy własna ekipa jest na innej budowie.</p></div>
+      <div><span class="mono">03</span><h3>Integratorzy automatyki</h3><p>Ręce do montażu szaf, okablowania i testów sygnałów w ramach Państwa projektu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+  <div class="wrap kontakt-siatka">
+    <div class="kontakt-dane">
+      <h2>Opisz maszynę, odezwę się z terminem</h2>
+      <p>Wystarczy kilka zdań: co trzeba zamontować lub uruchomić, gdzie i na kiedy. Zdjęcie tabliczki znamionowej albo dokumentacji bardzo pomaga.</p>
+      <ul class="linie">
+        <li><a href="tel:+48500314118"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>500 314 118</a></li>
+        <li><a href="mailto:samuelrzeznik@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg>samuelrzeznik@gmail.com</a></li>
+        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Bytom</span></li>
+      </ul>
+    </div>
+    <form class="formularz" id="formularz" novalidate>
+      <div class="szczebel" aria-hidden="true"><i></i><svg viewBox="0 0 30 22"><path d="M0 11h10M10 3v16M20 3v16M20 11h10" stroke="currentColor" stroke-width="2" fill="none"/></svg><i></i><span class="dioda"></span></div>
+      <div class="pola">
+        <div class="pole"><label for="f-imie">Imię i nazwisko lub firma</label><input id="f-imie" name="imie" autocomplete="name" required></div>
+        <div class="pole"><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" required></div>
+        <div class="pole"><label for="f-mail">E-mail</label><input id="f-mail" name="mail" type="email" autocomplete="email"></div>
+        <div class="pole"><label for="f-rodzaj">Czego dotyczy zlecenie</label>
+          <select id="f-rodzaj" name="rodzaj"><option>Montaż i ustawienie maszyny</option><option>Szafa sterownicza i okablowanie</option><option>Stanowisko z robotem</option><option>Uruchomienie i testy</option><option>Serwis lub modernizacja</option><option>Inne</option></select></div>
+        <div class="pole cale"><label for="f-opis">Opis: maszyna, miejsce, termin</label><textarea id="f-opis" name="opis" required></textarea></div>
+      </div>
+      <label class="zgoda"><input type="checkbox" required> <span>Zgadzam się na kontakt w sprawie zapytania. Dane przetwarzane są wyłącznie w tym celu.</span></label>
+      <button class="btn btn-run" type="submit">Wyślij zapytanie</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="stopka">
+  <div class="wrap">
+    <div class="szczebel" aria-hidden="true"><i></i><svg viewBox="0 0 30 22"><path d="M0 11h10M10 3v16M20 3v16M20 11h10" stroke="currentColor" stroke-width="2" fill="none"/></svg><i></i><span class="dioda"></span></div>
+    <div class="stopka-siatka">
+      <div>
+        <span class="marka"><svg aria-hidden="true"><use href="#znak"/></svg><span>SAMEK<small>AUTOMATION</small></span></span>
+        <p>Montaż maszyn przemysłowych, szafy sterownicze, uruchomienia i testy.</p>
+      </div>
+      <div>
+        <h4>Na stronie</h4>
+        <ul><li><a href="#zakres">Zakres prac</a></li><li><a href="#proces">Jak pracuję</a></li><li><a href="#dla-kogo">Dla kogo</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+      </div>
+      <div>
+        <h4>Dane firmy</h4>
+        <p>Samek Automation<br>Samuel Rzeźnik<br>41-902 Bytom<br>NIP 6263076653<br><a href="tel:+48500314118">500 314 118</a></p>
+      </div>
+    </div>
+    <p class="zrodla">Zdjęcia poglądowe z Wikimedia Commons: Clemenspool (CC0), KUKA Roboter GmbH (domena publiczna), Angga Panca Alam Anugrah, WireCrafters, EngelGMA (CC BY-SA 4.0).</p>
+    <div class="stopka-dol">
+      <span>© 2026 Samek Automation</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=samek-automation&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+<div class="komunikat" id="komunikat" role="status"></div>
+
+<script>
+(function(){
+  var top=document.getElementById('top');
+  function przewin(){top.classList.toggle('jasny',scrollY>40)}
+  przewin();addEventListener('scroll',przewin,{passive:true});
+
+  var panel=document.getElementById('panel'),burger=document.querySelector('.burger');
+  function menu(o){panel.classList.toggle('otwarte',o);panel.setAttribute('aria-hidden',!o);burger.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+  burger.addEventListener('click',function(){menu(true)});
+  panel.querySelector('.panel-zamknij').addEventListener('click',function(){menu(false)});
+  panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+  addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+
+  // styki zamykają się przy przewinięciu, ostatni szczebel zapala RUN
+  var rungi=document.querySelectorAll('.rung');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(w){w.forEach(function(x){if(x.isIntersecting){x.target.classList.add('zal');io.unobserve(x.target)}})},{threshold:.7});
+    rungi.forEach(function(r){io.observe(r)});
+  } else rungi.forEach(function(r){r.classList.add('zal')});
+
+  // karty: strzałki i przeciąganie myszą
+  document.querySelectorAll('[data-tor]').forEach(function(b){
+    b.addEventListener('click',function(){var t=document.getElementById(b.dataset.tor);var el=t.firstElementChild;var krok=el?el.getBoundingClientRect().width+14:300;t.scrollBy({left:krok*b.dataset.kier,behavior:'smooth'})});
+  });
+  document.querySelectorAll('.tor').forEach(function(t){
+    var x0,s0,ruch=false,wcis=false;
+    t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;wcis=true;ruch=false;x0=e.clientX;s0=t.scrollLeft});
+    addEventListener('pointermove',function(e){if(!wcis)return;var d=e.clientX-x0;if(Math.abs(d)>5)ruch=true;if(ruch)t.scrollLeft=s0-d});
+    addEventListener('pointerup',function(){wcis=false});
+    t.addEventListener('click',function(e){if(ruch){e.preventDefault();e.stopPropagation();ruch=false}},true);
+    t.addEventListener('dragstart',function(e){e.preventDefault()});
+  });
+
+  // formularz w podglądzie nie wysyła danych
+  var kom=document.getElementById('komunikat'),tm;
+  document.getElementById('formularz').addEventListener('submit',function(e){
+    e.preventDefault();
+    kom.textContent='To podgląd strony. Formularz zacznie wysyłać zapytania po wdrożeniu.';
+    kom.classList.add('widac');clearTimeout(tm);tm=setTimeout(function(){kom.classList.remove('widac')},4200);
+  });
+})();
+</script>
+</body>
+</html>
